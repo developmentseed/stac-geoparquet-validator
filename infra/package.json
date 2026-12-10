@@ -18,10 +18,10 @@
   "devDependencies": {
     "@types/node": "^26",
     "aws-cdk": "^2.1149.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "~7.0",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5"
   }
 }
